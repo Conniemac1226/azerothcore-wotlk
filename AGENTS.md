@@ -136,3 +136,23 @@ Custom (non-upstream) scripts go in `src/server/scripts/Custom/` (gitignored).
   randoms and brings them back as progression unlocks after restart.
 - `LFGMgr::GetDungeonsByRandom()` is exposed for the lock-info filtering
   path that matches random dungeon pools to their member instances.
+
+## Additional upstream guidance
+
+- Do not write live-stack end-to-end tests unless explicitly asked. Before changing an existing `e2e/` test, read
+  `e2e/README.md` and `.agents/docs/e2e-policy.md`.
+- Code, mechanisms, or data mirrored from another core retain upstream author credit when committed, even when adapted
+  for AzerothCore.
+- Planning docs go in `.agents/plans/<task-slug>/` (gitignored), named `<task-slug>.<TYPE>.md`.
+
+## Read also
+
+Before changing files in one of these areas, read the matching guidance and its own "Read also" list:
+
+- C++ under `src/**` or `modules/**` → `.agents/docs/cpp-guidelines.md`
+- Scripts under `src/server/scripts/**` → `.agents/docs/cpp-scripts.md`
+- SQL changes → `.agents/docs/sql-guidelines.md`
+- Script or pending world SQL changes → `.agents/docs/retail-evidence.md`
+- Build, configuration, tests, CMake, dependencies, or CI workflows → `.agents/docs/build.md`
+- Review or PR changes → `.agents/docs/code-review.md`; self-review or PR changes also read `.agents/docs/self-review-rules.md`
+- Agent documentation changes → `.agents/docs/README.md`
